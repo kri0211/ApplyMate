@@ -53,6 +53,20 @@ ApplyMate/
 └── README.md
 ```
 
+## 5. Application Screenshots
+
+### Login Page
+![ApplyMate Login](screenshots/login.png)
+
+### Dashboard
+![ApplyMate Dashboard](screenshots/dashboard.png)
+
+### Applications Page
+![Applications List](screenshots/applications.png)
+
+### Add Application
+![Add Application Form](screenshots/add-application.png)
+
 ## 5. Installation and Setup
 
 ### Prerequisites
