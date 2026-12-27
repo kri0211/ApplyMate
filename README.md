@@ -120,11 +120,47 @@ The following application operations were manually checked:
 - Sorting applications by date.
 - Checking database persistence after refreshing.
 
-## 9. AI-Assisted Development
+## 9. AI-Assisted Development Using Code0
 
-CodeZero AI was used during development to assist with backend implementation and code generation.
+Code0 was used as an AI development assistant during the backend development of ApplyMate. It helped with understanding the backend architecture, generating code, and organizing the implementation.
 
-The generated implementation was reviewed and manually tested, including database connectivity and application CRUD operations.
+### Development Activities
+
+**1. Backend Architecture and Project Structure**
+
+- Used Code0 to assist in planning the Express and Mongoose backend structure.
+- Created separate folders for configuration, models, routes, controllers, and middleware.
+- Independently reviewed the generated project structure.
+
+**2. MongoDB Integration**
+
+- Used Code0 to assist with configuring the MongoDB Atlas connection using Mongoose.
+- Implemented environment variables for database configuration.
+- Independently verified that the backend successfully connected to MongoDB Atlas.
+
+**3. REST API Development**
+
+- Used Code0 to assist with implementing REST API endpoints for application management.
+- Developed operations to create, retrieve, update, and delete application records.
+- Tested the endpoints and verified their responses.
+
+**4. Error Handling and Server Configuration**
+
+- Used Code0 to assist with Express server configuration and centralized error-handling middleware.
+- Reviewed the middleware and server setup.
+- Verified that the backend started successfully.
+
+### Independent Verification
+
+The generated implementation was independently checked by:
+
+- Starting the backend using `npm run dev`.
+- Verifying the MongoDB Atlas connection.
+- Testing GET, POST, PUT, and DELETE operations.
+- Checking that application records persisted after refreshing the frontend.
+
+Code0 assisted with development, while implementation review and functional verification were performed independently.
+
 
 ## 10. Future Improvements
 
