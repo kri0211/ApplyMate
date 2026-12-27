@@ -67,7 +67,7 @@ ApplyMate/
 ### Add Application
 ![Add Application Form](screenshots/add-application.png)
 
-## 5. Installation and Setup
+## 6. Installation and Setup
 
 ### Prerequisites
 - Node.js and npm
@@ -108,7 +108,7 @@ Open the local URL displayed by Vite, usually:
 
 `http://localhost:5173`
 
-## 6. API Endpoints
+## 7. API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -117,11 +117,11 @@ Open the local URL displayed by Vite, usually:
 | PUT | /api/applications/:id | Update an application |
 | DELETE | /api/applications/:id | Delete an application |
 
-## 7. Authentication Note
+## 8. Authentication Note
 
 The current login and registration functionality is a frontend demonstration using browser localStorage. It is not production-grade authentication. Passwords are not securely stored, and application records are not isolated by user.
 
-## 8. Testing
+## 9. Testing
 
 The following application operations were manually checked:
 
@@ -134,7 +134,7 @@ The following application operations were manually checked:
 - Sorting applications by date.
 - Checking database persistence after refreshing.
 
-## 9. AI-Assisted Development Using Code0
+## 10. AI-Assisted Development Using Code0
 
 Code0 was used as an AI development assistant during the backend development of ApplyMate. It helped with understanding the backend architecture, generating code, and organizing the implementation.
 
@@ -176,7 +176,7 @@ The generated implementation was independently checked by:
 Code0 assisted with development, while implementation review and functional verification were performed independently.
 
 
-## 10. Future Improvements
+## 11. Future Improvements
 
 - Secure authentication using JWT and password hashing.
 - User-specific application records.
@@ -184,6 +184,6 @@ Code0 assisted with development, while implementation review and functional veri
 - Resume and document management.
 - Deployment to a cloud hosting platform.
 
-## 11. Author
+## 12. Author
 
 Developed as a MERN stack project for a software development internship assessment.
